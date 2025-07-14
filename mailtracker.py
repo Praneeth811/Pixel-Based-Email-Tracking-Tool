@@ -133,7 +133,7 @@ from email.mime.text import MIMEText
 
 sender_email = "praneethtirumalasetty811@gmail.com"
 receiver_email = "mohammednorulashik@gmail.com"
-app_password = "mcbg ufzb xhix orld"
+app_password = "**** **** **** ****"
 
 msg = MIMEMultipart("alternative")
 msg["Subject"] = "Tracked Email"
